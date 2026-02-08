@@ -7,8 +7,10 @@ caminho = askdirectory(title='Selecione uma pasta')
 lista_arquivos = os.listdir(caminho)
 
 locais = {
-    "imagens": ["jpg", "jpeg", "png", "gif", "bmp"],
-    "planilhas": ["xls", "xlsx", "csv"],
+    "imagens": [".jpg", ".png"],
+    "planilhas": [".xlsx"],
+    "pdfs": [".pdf"],
+    "csv": [".csv"],
 }
 
 for arquivo in lista_arquivos:
